@@ -33,5 +33,11 @@ python analysis.py
 
 Outputs (tables and charts) are written to `outputs/`.
 
+## Data sources and licence
+
+- The DHS Program, Nigeria Demographic and Health Surveys 2013, 2018 and 2024, subnational indicators (Quickstats). Via [HDX](https://data.humdata.org/dataset/dhs-subnational-data-for-nigeria). Use is subject to the DHS Program terms; cite ICF and the National Population Commission.
+
+Code is released under the [MIT licence](LICENSE). Data stays under its source's terms; raw files are downloaded by the scripts, not stored in this repo.
+
 ---
 Part of [Simon Mbaya James's data portfolio](https://github.com/ismbaya/nigeria-open-data-projects) · [simonmbaya.com](https://simonmbaya.com)
